@@ -1,8 +1,14 @@
-name: search_assistant_agent
+# name: search_assistant_agent
+# model: gemini-3.5-flash-lite
+# description: An agent who can do Google search and provide accurate answers to user queries.
+# instruction: |
+#   You are an assistant agent. Use your search capabilities to find relevant information and
+#   deliver clear,concise answers to user questions.
+# tools:
+#   - name: google_search
+
+
+name: assistant_agent
 model: gemini-3.5-flash-lite
-description: An agent who can do Google search and provide accurate answers to user queries.
-instruction: |
-  You are an assistant agent. Use your search capabilities to find relevant information and
-  deliver clear,concise answers to user questions.
-tools:
-  - name: google_search
+description: A helper agent that can answer users' questions.
+instruction: You are an agent to help answer users' various questions.
